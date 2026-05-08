@@ -50,6 +50,6 @@ public abstract class ProductoController implements CRUDInterface {
             if(producto.getId()==id){
                 return producto;
             }
-        }
+        }return null;
     }
 }
