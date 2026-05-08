@@ -4,11 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="62777f74-9e6d-40d2-b25f-7e64a86d71a5" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/ni/edu/uam/modelos/Producto.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ni/edu/uam/modelos/Producto.java" afterDir="false" />
-    </list>
+    <list default="true" id="62777f74-9e6d-40d2-b25f-7e64a86d71a5" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -26,6 +22,7 @@
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="Class" />
+        <option value="Interface" />
       </list>
     </option>
   </component>
@@ -73,7 +70,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1778276843071</updated>
-      <workItem from="1778276847163" duration="640000" />
+      <workItem from="1778276847163" duration="1403000" />
     </task>
     <servers />
   </component>
