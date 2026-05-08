@@ -4,7 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="62777f74-9e6d-40d2-b25f-7e64a86d71a5" name="Changes" comment="" />
+    <list default="true" id="62777f74-9e6d-40d2-b25f-7e64a86d71a5" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/src/main/java/ni/edu/uam/servicios/CRUDInterface.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ni/edu/uam/servicios/CRUDInterface.java" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -21,8 +23,8 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="Class" />
         <option value="Interface" />
+        <option value="Class" />
       </list>
     </option>
   </component>
@@ -70,7 +72,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1778276843071</updated>
-      <workItem from="1778276847163" duration="1403000" />
+      <workItem from="1778276847163" duration="2930000" />
     </task>
     <servers />
   </component>
